@@ -43,5 +43,5 @@ jupyter notebook
 ```
 
 ## Team
-- TBD
-- TBD
+- Orian Alfasi
+- Ido Rotner
