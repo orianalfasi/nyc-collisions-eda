@@ -10,6 +10,4 @@ venv/
 .DS_Store
 Thumbs.db
 
-data/raw/*.csv
-data/external/*.csv
 data/processed/*.parquet

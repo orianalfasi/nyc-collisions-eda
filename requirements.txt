@@ -5,4 +5,5 @@ seaborn
 plotly
 pyarrow
 scikit-learn
+holidays
 jupyter
